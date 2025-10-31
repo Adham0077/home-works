@@ -19,11 +19,4 @@ export const ProductCard = ({ img, title, sub_title='', icon='' }) => {
   );
 };
 
-// export const Product3Card = ({ img, title }) => {
-//   return (
-//     <div>
-//       <img className="w-[239px] h-[336px]" src={img} alt="img" />
-//       <h3 className="text-xl font-bold">{title}</h3>
-//     </div>
-//   );
-// };
+

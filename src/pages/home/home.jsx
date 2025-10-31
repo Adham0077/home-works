@@ -56,7 +56,7 @@ export const Home = () => {
 
       <section className="mt-10 mb-[62px]">
         <div className="container">
-          <h2>Рукнлар</h2>
+          <h2 className="mb-8 font-semibold text-3xl">Рукнлар</h2>
           <div className="grid grid-cols-6 gap-4">
             {categoryData.map((item) => (
               <CategoryCard key={item.id} {...item} />
@@ -77,7 +77,7 @@ export const Home = () => {
       <section>
         <div className="container">
           <h1 className="mb-8 font-semibold text-3xl">Аудио китоблар</h1>
-          <div className="display: flex gap-6">
+          <div className="flex gap-6">
             {products.map((item) => (
               <AudioCard key={item.id} {...item} />
             ))}

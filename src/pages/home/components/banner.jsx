@@ -13,7 +13,7 @@ export const Banner = () => {
               <h2 className="text-2xl font-bold ml-4 mb-3">Кўп ўқилаётганлар</h2>
               <Hero />
             </div>
-            <div className="w-[600px] h-[200px] flex gap-3 m-8">
+            <div className="w-[600px] h-[200px] flex gap-3 m-8 text-center">
               {
                 products.filter((e, i) => i <= 2)
                   .map((item) => (
